@@ -1,0 +1,17 @@
+# ===== 核心实验依赖（Python 3.10+，开发环境为 3.14）=====
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+jieba>=0.42.1
+requests>=2.31
+Flask>=3.0
+
+# ===== 可选：复现开源中文 RoBERTa 检测器 =====
+# 不安装时 05 实验会自动跳过 hf_roberta 检测器，其余实验完整可复现
+# torch>=2.2
+# transformers>=4.40
+
+# ===== 开发/测试（标准库 unittest 亦可）=====
+# pytest>=8.0

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教师端综合研判看板 · AI 文本检测教学实验</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="nav">
+  <span class="brand">AI 文本检测与“去 AI 味”攻防教学实验</span>
+  <a href="/">写作辅助分析</a>
+  <a href="/teacher" class="active">教师综合研判看板</a>
+</header>
+<div class="wrap">
+  <div class="notice">
+    <b>核心原则：检测分数只是线索，不是结论。</b>
+    本看板汇总多检测器一致性、攻击鲁棒性、水印边界与过程性研判清单，
+    <b>任何单一检测器（或本看板的分层标签）都不得直接作为认定作弊的依据</b>；
+    须结合过程数据、文本内证据、面谈复核与学生申辩，并履行学校程序。
+  </div>
+
+  <div id="kpis" class="grid3"></div>
+
+  <div class="card">
+    <h2>实验关键发现（自动汇总）</h2>
+    <ul id="findings"></ul>
+  </div>
+
+  <div class="card">
+    <h2>对比图表</h2>
+    <div id="figures"></div>
+  </div>
+
+  <div class="card">
+    <h2>检测器基础指标（留出评测集）</h2>
+    <div style="overflow-x:auto"><table id="cleanTable"></table></div>
+  </div>
+
+  <div class="card">
+    <h2>规避手段攻击结果（AI 样本，ASR 越高越易被绕过）</h2>
+    <div style="overflow-x:auto"><table id="attackTable"></table></div>
+  </div>
+
+  <div class="card">
+    <h2>样本研判浏览器（点击行查看详情与研判清单）</h2>
+    <div style="margin-bottom:10px">
+      <select id="fLabel"><option value="">全部标签</option><option value="human">人类</option><option value="ai">AI</option></select>
+      <select id="fSource"><option value="">全部来源</option><option value="hc3">HC3问答</option>
+        <option value="llm_generated">自建LLM作文</option><option value="jd_real">真实JD</option></select>
+    </div>
+    <div style="overflow-x:auto"><table id="sampleTable"></table></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+const DET_CN = {rule_rubric:'规则风格', tfidf_lr:'TF-IDF+LR', stylo_rf:'风格随机森林',
+  hf_roberta_zh:'中文RoBERTa', llm_judge:'LLM评审'};
+const COND_CN = {original:'原始', synonym:'同义词替换', restructure:'句式重组',
+  colloquial:'口语化', typo:'低频误写', llm_paraphrase:'LLM深度改写'};
+const COHORT_CN = {all_heldout_eval:'全部留出评测', hc3_test:'HC3同分布测试',
+  jd_human:'JD模板化人类(只看FPR)', ood_gen:'学生风格AI作文(只看召回)'};
+let DASH = null, SAMPLES = [];
+
+function table(el, rows, cols){
+  if(!rows || !rows.length){ el.innerHTML = '<p class="muted">暂无数据</p>'; return; }
+  el.innerHTML = '<tr>' + cols.map(c=>`<th>${c.title}</th>`).join('') + '</tr>' +
+    rows.map(r => '<tr>' + cols.map(c=>`<td>${c.fmt ? c.fmt(r[c.key], r) : (r[c.key] ?? '')}</td>`).join('') + '</tr>').join('');
+}
+
+async function init(){
+  const d = await (await fetch('/api/dashboard')).json();
+  if(!d.ok){ document.getElementById('findings').innerHTML = `<li>${d.error}</li>`; return; }
+  DASH = d;
+  document.getElementById('kpis').innerHTML = [
+    ['样本总数', d.n_samples, `人类 ${d.n_by_label.human||0} · AI ${d.n_by_label.ai||0}`],
+    ['检测评分行', d.n_detection_rows, `检测器：${d.detectors.map(x=>DET_CN[x]||x).join('、')}`],
+    ['对比图表', d.figures.length, '位于 outputs/figures/'],
+  ].map(([cap,num,sub])=>`<div class="kpi"><div class="num">${num}</div><div class="cap">${cap}<br>${sub}</div></div>`).join('');
+
+  document.getElementById('findings').innerHTML = d.findings.map(f=>`<li style="margin:6px 0">${f}</li>`).join('');
+  document.getElementById('figures').innerHTML = d.figures.map((f,i)=>
+    `<figure><img src="/figures/${f}?v=${i}" alt="${f}"><figcaption>${f}</figcaption></figure>`).join('');
+
+  const clean = d.clean_metrics;
+  const na = v => (v===null || v===undefined || v==='NaN') ? 'NA' : v;
+  table(document.getElementById('cleanTable'), clean, [
+    {key:'detector', title:'检测器', fmt:v=>DET_CN[v]||v},
+    {key:'cohort', title:'评测集', fmt:v=>COHORT_CN[v]||v}, {key:'n', title:'N'},
+    {key:'precision', title:'精确率', fmt:na}, {key:'recall', title:'召回率', fmt:na},
+    {key:'f1', title:'F1', fmt:(v,r)=>`${na(v)} <span class="muted">${r.f1_ci||''}</span>`},
+    {key:'fpr', title:'误报率', fmt:(v,r)=>`${na(v)} <span class="muted">${r.fpr_ci||''}</span>`},
+    {key:'threshold', title:'阈值'},
+  ]);
+  table(document.getElementById('attackTable'), d.attack_metrics, [
+    {key:'detector', title:'检测器', fmt:v=>DET_CN[v]||v},
+    {key:'condition', title:'规避手段', fmt:v=>COND_CN[v]||v},
+    {key:'n_pairs', title:'配对数'}, {key:'n_detected_before', title:'改前检出'},
+    {key:'flips_to_human', title:'翻转为人类'},
+    {key:'asr_conditional', title:'条件ASR', fmt:v=>na(v)},
+    {key:'recall_before', title:'改前召回'}, {key:'recall_after', title:'改后召回'},
+    {key:'score_drop', title:'分数下降'}, {key:'mcnemar_p', title:'McNemar p'},
+  ]);
+
+  const s = await (await fetch('/api/samples')).json();
+  SAMPLES = s.samples || [];
+  renderSamples();
+  document.getElementById('fLabel').onchange = renderSamples;
+  document.getElementById('fSource').onchange = renderSamples;
+}
+
+function tierOf(scores){
+  const vals = Object.entries(scores).filter(([k,v])=>v!=null);
+  const flagged = vals.filter(([k,v])=>v>=0.5).length; // 浏览器仅作展示排序，实际阈值见检测表
+  if(flagged>=2) return ['orange','多信号偏高'];
+  if(flagged===1) return ['yellow','单信号偏高'];
+  return ['green','统计信号较弱'];
+}
+
+function renderSamples(){
+  const fl = document.getElementById('fLabel').value;
+  const fs = document.getElementById('fSource').value;
+  const rows = SAMPLES.filter(s=>(!fl||s.label===fl)&&(!fs||s.source===fs));
+  const el = document.getElementById('sampleTable');
+  el.innerHTML = '<tr><th>ID</th><th>标签</th><th>来源/体裁</th><th>字数</th><th>各检测器 P(AI)</th><th>辅助分层</th></tr>' +
+    rows.map(s=>{
+      const [t,tl] = tierOf(s.scores);
+      const sc = Object.entries(s.scores).filter(([k,v])=>v!=null)
+        .map(([k,v])=>`${DET_CN[k]||k}:${Number(v).toFixed(2)}`).join(' / ');
+      return `<tr style="cursor:pointer" onclick="showSample('${s.sample_id}')">
+        <td><code>${s.sample_id}</code></td>
+        <td><span class="pill ${s.label}">${s.label==='human'?'人类':'AI'}</span></td>
+        <td>${s.source}<br><span class="muted">${s.genre||''} · ${s.split}</span></td>
+        <td>${s.n_chars}</td><td>${sc||'-'}</td>
+        <td><span class="pill ${t}">${tl}</span></td></tr>`;
+    }).join('');
+}
+
+const CHECKLIST = [
+  '核对作业要求与提交时间，确认检测对象与版本（终稿）一致',
+  '查看多检测器一致性与校准后的误报率，而非只看一家分数',
+  '检查是否存在模板化体裁（公文/招聘/法条/百科）导致的高误报风险',
+  '核对文本内证据：事实、引用、数据、专有名词是否真实且可溯源',
+  '调取过程性材料：草稿、编辑历史、粘贴记录、资料检索与大纲',
+  '与学生面谈：要求解释关键论证、现场改写或复述研究过程',
+  '评估特殊情形：非母语、读写障碍、模板训练、合作写作等偏差因素',
+  '向学生告知证据与口径，给予说明、申辩与补充材料机会',
+  '由教研室/学术委员会按学校程序复核，留存完整证据链',
+  '结论区分“AI 辅助未声明”“不当代写”“独立完成”等不同性质',
+];
+
+async function showSample(id){
+  const d = await (await fetch('/api/sample/'+id)).json();
+  if(!d.ok) return;
+  const s = d.sample, a = d.analysis;
+  const detRows = d.detections.map(r=>`<tr><td>${DET_CN[r.detector]||r.detector}</td>
+    <td>${r.score==null?'-':r.score.toFixed(3)}</td><td>${r.threshold?.toFixed(3)}</td>
+    <td>${r.pred==null?'-':(r.pred?'<span class="pill ai">判 AI</span>':'<span class="pill human">判人类</span>')}</td></tr>`).join('');
+  document.getElementById('modal').innerHTML = `
+    <button class="close" onclick="document.getElementById('modalBg').style.display='none'">关闭</button>
+    <h2>样本 <code>${s.sample_id}</code></h2>
+    <p><span class="pill ${s.label}">${s.label==='human'?'人类真实样本':'AI 生成样本'}</span>
+       ${s.source} · ${s.genre||''} · ${s.split} · 模型：${s.model||'-'}</p>
+    <p class="muted">${s.provenance||''}</p>
+    <h3>原文</h3>
+    <div style="white-space:pre-wrap;background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:14px;max-height:280px;overflow:auto">${s.text}</div>
+    <div class="grid2" style="margin-top:14px">
+      <div><h3>检测器评分</h3><table>${detRows}</table>
+        <p class="muted" style="margin-top:8px">规则分 ${a.rule_score}；套话：${(a.ai_phrase_hits||[]).join('、')||'无'}</p></div>
+      <div><h3>教师研判清单（需逐项人工完成）</h3>
+        <ul class="checklist">${CHECKLIST.map((c,i)=>`<li><label><input type="checkbox" data-i="${i}">${c}</label></li>`).join('')}</ul>
+      </div>
+    </div>
+    <div class="notice" style="margin-top:14px">检测器结果仅用于确定复核优先级；勾选状态只保存在本浏览器页面，不构成最终结论。</div>`;
+  document.getElementById('modalBg').style.display='block';
+}
+document.getElementById('modalBg').onclick = e => { if(e.target.id==='modalBg') e.target.style.display='none'; };
+init();
+</script>
+</body>
+</html>

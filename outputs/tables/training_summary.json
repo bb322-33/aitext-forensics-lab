@@ -1,0 +1,17 @@
+{
+  "n_train": 235,
+  "n_val": 40,
+  "train_label_counts": {
+    "human": 107,
+    "ai": 128
+  },
+  "val_label_counts": {
+    "human": 20,
+    "ai": 20
+  },
+  "thresholds": {
+    "rule_rubric": 0.2853448773535385,
+    "tfidf_lr": 0.485544680684146,
+    "stylo_rf": 0.9275
+  }
+}

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>“去 AI 味”写作辅助实验室 · 本地工具</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="nav">
+  <span class="brand">AI 文本检测与“去 AI 味”攻防教学实验</span>
+  <a href="/" class="active">写作辅助分析</a>
+  <a href="/teacher">教师综合研判看板</a>
+  <a href="https://hf-mirror.com/Hello-SimpleAI/chatgpt-detector-roberta-chinese" target="_blank" rel="noopener">开源检测器参考 ↗</a>
+</header>
+<div class="wrap">
+  <div class="notice">
+    本工具仅用于<b>写作质量改进、检测原理教学与检测器鲁棒性研究</b>。它展示的是统计线索，
+    <b>不能判定作者身份或作弊</b>；不提供、也不承诺“一键规避检测”，请勿用于作业作弊或消除版权溯源信息。
+  </div>
+
+  <div class="card">
+    <h1>“AI 味”特征分析与写作改进建议</h1>
+    <p class="muted">所有计算均在本机完成（规则 / TF-IDF+LR / 风格随机森林三个本地检测器），文本不会上传到任何检测服务。</p>
+    <textarea id="txt" placeholder="粘贴需要分析的中文段落（建议 150 字以上，结果更稳定）……"></textarea>
+    <div>
+      <button class="btn" id="go">开始分析</button>
+      <button class="btn secondary" id="demoAi">填入 AI 风格示例</button>
+      <button class="btn secondary" id="demoHuman">填入人类风格示例</button>
+    </div>
+  </div>
+
+  <div id="result" style="display:none">
+    <div class="card">
+      <h2>研判辅助分层（非作弊认定）</h2>
+      <div id="support"></div>
+      <p class="muted" id="ethics"></p>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>检测器评分（P(AI)）</h2>
+        <div id="scores"></div>
+        <p class="muted">红色竖线为验证集按 10% 误报率校准的判 AI 阈值；阈值附近的样本应视为不确定。</p>
+      </div>
+      <div class="card">
+        <h2>可解释规则分项</h2>
+        <div id="reasons"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>命中的高频 AI 套话</h2>
+      <div id="phrases"></div>
+    </div>
+
+    <div class="card">
+      <h2>写作改进建议（聚焦表达质量，而非“骗过检测器”）</h2>
+      <div id="suggestions"></div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h2>关键统计特征</h2>
+        <div id="features"></div>
+      </div>
+      <div class="card">
+        <h2>统计水印探针（KGW 教学方案）</h2>
+        <div id="watermark"></div>
+        <p class="muted">该探针使用本实验自有的密钥与字符方案，与任何真实平台的水印<b>不对齐</b>。
+          普通文本 z 近似正态分布；“未检出”不能证明没有 AI 参与。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DEMO_AI = `首先，人工智能技术在当今社会扮演着重要角色，对各行各业的发展具有重要意义。其次，随着大模型技术的不断进步，数字化转型深入推进，为经济高质量发展注入新活力。综上所述，我们应当全面提升自身能力，积极拥抱变化，共同迎接更加广阔的发展前景。`;
+const DEMO_HUMAN = `上周三晚上九点多，实验室的空调坏了，机房里闷得像蒸笼。我和老周对着抓包数据排查了快两个小时，最后发现是负载均衡器把一半请求转到了一台过期证书的节点上。说起来好笑，真正的告警反而被我们忽略了——它在下午就发过邮件，被规则当成了重复噪声。这件事让我重新理解了老师课上讲的“告警疲劳”：工具再多，最后做判断的还是人。`;
+document.getElementById('demoAi').onclick = () => document.getElementById('txt').value = DEMO_AI;
+document.getElementById('demoHuman').onclick = () => document.getElementById('txt').value = DEMO_HUMAN;
+
+function bar(label, score, threshold){
+  const pct = (score*100).toFixed(1);
+  const mark = threshold != null ? `<div class="thr-mark" style="left:${threshold*100}%" title="阈值 ${threshold}"></div>` : '';
+  return `<div class="scorebar"><div class="lab"><span>${label}</span><span>${pct}%</span></div>
+    <div class="track"><div class="fill" style="width:${pct}%"></div>${mark}</div></div>`;
+}
+
+document.getElementById('go').onclick = async () => {
+  const text = document.getElementById('txt').value.trim();
+  const btn = document.getElementById('go');
+  if(text.length < 20){ alert('请输入至少 20 个字符'); return; }
+  btn.disabled = true; btn.textContent = '分析中…';
+  try{
+    const r = await fetch('/api/analyze', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({text})});
+    const d = await r.json();
+    if(!d.ok){ alert(d.error || '分析失败'); return; }
+    document.getElementById('result').style.display = 'block';
+    const s = d.decision_support;
+    document.getElementById('support').innerHTML =
+      `<span class="pill ${s.tier}">${s.label}</span><p class="muted" style="margin-top:10px">${s.disclaimer}</p>`;
+    document.getElementById('ethics').textContent = d.ethics_notice;
+    const nameMap = {rule_rubric:'规则风格检测器', tfidf_lr:'TF-IDF+逻辑回归', stylo_rf:'风格随机森林'};
+    document.getElementById('scores').innerHTML = Object.entries(d.scores)
+      .map(([k,v]) => bar(nameMap[k]||k, v, d.thresholds[k])).join('');
+    document.getElementById('reasons').innerHTML = d.rule_reasons.map(r =>
+      `<div class="scorebar"><div class="lab"><span>${r.detail}</span><span>${(r.score*100).toFixed(0)}%</span></div>
+       <div class="track"><div class="fill" style="width:${r.score*100}%"></div></div></div>`).join('');
+    document.getElementById('phrases').innerHTML = d.ai_phrase_hits.length
+      ? d.ai_phrase_hits.map(p=>`<span class="phrase">${p}</span>`).join('')
+      : '<span class="muted">未命中内置高频套话词表。</span>';
+    const lvlClass = {'高':'high','中':'mid','低':'','提示':'','合规':'mid'};
+    document.getElementById('suggestions').innerHTML = d.suggestions.map(t =>
+      `<div class="suggestion ${lvlClass[t.level]||''}"><span class="lvl">【${t.level}优先】${t.title}</span><div>${t.detail}</div></div>`).join('');
+    const f = d.features;
+    const rows = [['句长变异系数 Burstiness','sent_len_cv'],['平均句长（词）','sent_len_mean'],
+      ['类符形符比 TTR','ttr'],['逗号/句号比','comma_period_ratio'],['AI套话/百字','ai_phrase_per_100'],
+      ['连接词/百字','connector_per_100'],['第一人称/百字','first_person_per_100'],
+      ['语气词/百字','particle_per_100'],['字符三元意外度','char_lm_surprisal']];
+    document.getElementById('features').innerHTML = '<table>' + rows.map(([k,key]) =>
+      `<tr><td>${k}</td><td><code>${f[key] ?? '-'}</code></td></tr>`).join('') + '</table>';
+    const w = d.watermark_probe;
+    document.getElementById('watermark').innerHTML =
+      `<table><tr><td>z 统计量</td><td><code>${w.z}</code></td></tr>
+       <tr><td>绿名单/有效位置</td><td>${w.green} / ${w.tokens}</td></tr>
+       <tr><td>z≥4 显著</td><td>${w.detected_at_z4 ? '是（但方案不对齐，无实际溯源意义）' : '否（预期结果）'}</td></tr></table>`;
+  } finally { btn.disabled = false; btn.textContent = '开始分析'; }
+};
+</script>
+</body>
+</html>

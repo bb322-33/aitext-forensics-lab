@@ -1,0 +1,422 @@
+﻿sample_id,source,domain,genre,label,model,split,n_chars,prompt,provenance
+hc3_baike_h0001,hc3,baike,hc3_baike_qa,human,human,train,258,我有一个计算机相关的问题，请用中文回答，什么是 频分多路复用,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=82ae37e92f620478
+hc3_baike_h0002,hc3,baike,hc3_baike_qa,human,human,val,360,我有一个计算机相关的问题，请用中文回答，什么是 寻址方式,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=0f7d2d2004a54c04
+hc3_baike_h0003,hc3,baike,hc3_baike_qa,human,human,train,239,我有一个计算机相关的问题，请用中文回答，什么是 多媒体操作系统,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=3fd54991ab4c5e7d
+hc3_baike_h0004,hc3,baike,hc3_baike_qa,human,human,val,404,我有一个信息科学相关的问题，请用中文回答，什么是 城域网的光缆线路设计,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=0993abbeb77c4559
+hc3_baike_h0005,hc3,baike,hc3_baike_qa,human,human,train,264,我有一个计算机相关的问题，请用中文回答，什么是 安腾处理器,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=8537786b757404e4
+hc3_baike_h0006,hc3,baike,hc3_baike_qa,human,human,test,209,我有一个计算机相关的问题，请用中文回答，什么是 cmd.exe,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=49e9b0f2001ccba4
+hc3_baike_h0007,hc3,baike,hc3_baike_qa,human,human,val,504,我有一个信息科学相关的问题，请用中文回答，什么是 业务转售商,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=a32a2265aafa883d
+hc3_baike_h0008,hc3,baike,hc3_baike_qa,human,human,train,199,我有一个信息科学相关的问题，请用中文回答，什么是 数学模型,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=518d499c5c9048a8
+hc3_baike_h0009,hc3,baike,hc3_baike_qa,human,human,train,199,我有一个计算机相关的问题，请用中文回答，什么是 程序设计语言,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=d2109b71b4df1528
+hc3_baike_h0010,hc3,baike,hc3_baike_qa,human,human,train,367,我有一个计算机相关的问题，请用中文回答，什么是 硬盘安装,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=c1a2cb020ed04250
+hc3_baike_h0011,hc3,baike,hc3_baike_qa,human,human,test,499,我有一个信息科学相关的问题，请用中文回答，什么是 竞争接入提供商,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=82d8530f33437831
+hc3_baike_h0012,hc3,baike,hc3_baike_qa,human,human,train,279,我有一个信息科学相关的问题，请用中文回答，什么是 adsl,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=80c7b7355c8b7638
+hc3_baike_h0013,hc3,baike,hc3_baike_qa,human,human,train,284,我有一个信息科学相关的问题，请用中文回答，什么是 ISO格式,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=5334bab2495acb67
+hc3_baike_h0014,hc3,baike,hc3_baike_qa,human,human,train,296,我有一个信息科学相关的问题，请用中文回答，什么是 同信道,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=cbe5d1151a45ea15
+hc3_baike_h0015,hc3,baike,hc3_baike_qa,human,human,train,265,我有一个计算机相关的问题，请用中文回答，什么是 多路复用技术,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=c922b7a884d3fda2
+hc3_baike_h0016,hc3,baike,hc3_baike_qa,human,human,train,355,我有一个计算机相关的问题，请用中文回答，什么是 总线结构,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=f0aac95959a9d834
+hc3_baike_h0017,hc3,baike,hc3_baike_qa,human,human,train,332,我有一个信息科学相关的问题，请用中文回答，什么是 电话应答记录器,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=04f0bf066d5e94d3
+hc3_baike_h0018,hc3,baike,hc3_baike_qa,human,human,train,291,我有一个信息科学相关的问题，请用中文回答，什么是 递归可枚举集合,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=8fe1e5d1115c064f
+hc3_baike_h0019,hc3,baike,hc3_baike_qa,human,human,train,377,我有一个信息科学相关的问题，请用中文回答，什么是 VMware vSphere,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=82aca1e0115f1124
+hc3_baike_h0020,hc3,baike,hc3_baike_qa,human,human,train,323,我有一个信息科学相关的问题，请用中文回答，什么是 软件测试方法,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=049f3b2b72c38a8d
+hc3_baike_h0021,hc3,baike,hc3_baike_qa,human,human,val,252,我有一个信息科学相关的问题，请用中文回答，什么是 二维码业务平台,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=903af3276158b78e
+hc3_baike_h0022,hc3,baike,hc3_baike_qa,human,human,test,259,我有一个计算机相关的问题，请用中文回答，什么是 桌面排版,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=b513feeffe0ead4c
+hc3_baike_h0023,hc3,baike,hc3_baike_qa,human,human,test,187,我有一个信息科学相关的问题，请用中文回答，什么是 远距离同频干扰问题,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=e750b2fe85f3eb94
+hc3_baike_h0024,hc3,baike,hc3_baike_qa,human,human,train,216,我有一个信息科学相关的问题，请用中文回答，什么是 DIP,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=304b1afcf0315245
+hc3_baike_a0001,hc3,baike,hc3_baike_qa,ai,chatgpt,train,356,我有一个计算机相关的问题，请用中文回答，什么是 语法分析器,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=1b8eab37e034544b
+hc3_baike_a0002,hc3,baike,hc3_baike_qa,ai,chatgpt,val,182,我有一个信息科学相关的问题，请用中文回答，什么是 arpanet,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=375befce234f3710
+hc3_baike_a0003,hc3,baike,hc3_baike_qa,ai,chatgpt,train,193,我有一个计算机相关的问题，请用中文回答，什么是 Internet Explorer for Mac,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=8e0cd0ee8f028ba8
+hc3_baike_a0004,hc3,baike,hc3_baike_qa,ai,chatgpt,train,197,我有一个计算机相关的问题，请用中文回答，什么是 图像识别,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=7208f61fbc1959d4
+hc3_baike_a0005,hc3,baike,hc3_baike_qa,ai,chatgpt,val,183,我有一个信息科学相关的问题，请用中文回答，什么是 eclipse,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=801692faa1cb8bcf
+hc3_baike_a0006,hc3,baike,hc3_baike_qa,ai,chatgpt,train,264,我有一个计算机相关的问题，请用中文回答，什么是 专家系统,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=1d1ac23ac6afea47
+hc3_baike_a0007,hc3,baike,hc3_baike_qa,ai,chatgpt,train,329,我有一个信息科学相关的问题，请用中文回答，什么是 NoSQL,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=4124cbbf8278ebf7
+hc3_baike_a0008,hc3,baike,hc3_baike_qa,ai,chatgpt,train,387,我有一个信息科学相关的问题，请用中文回答，什么是 AMOLED,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=51db48aa8b0b1374
+hc3_baike_a0009,hc3,baike,hc3_baike_qa,ai,chatgpt,train,190,我有一个信息科学相关的问题，请用中文回答，什么是 表面波传输线,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=c859ad30e40ee817
+hc3_baike_a0010,hc3,baike,hc3_baike_qa,ai,chatgpt,train,251,我有一个计算机相关的问题，请用中文回答，什么是 机器学习,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=addda7933c3e4087
+hc3_baike_a0011,hc3,baike,hc3_baike_qa,ai,chatgpt,train,188,我有一个计算机相关的问题，请用中文回答，什么是 Windows 10,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=823aeb01828928f9
+hc3_baike_a0012,hc3,baike,hc3_baike_qa,ai,chatgpt,test,245,我有一个信息科学相关的问题，请用中文回答，什么是 顺序栈,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=17ffdaa3652c4ab7
+hc3_baike_a0013,hc3,baike,hc3_baike_qa,ai,chatgpt,val,235,我有一个计算机相关的问题，请用中文回答，什么是 可视化编程,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=0dff8b8bcdec9755
+hc3_baike_a0014,hc3,baike,hc3_baike_qa,ai,chatgpt,train,335,我有一个计算机相关的问题，请用中文回答，什么是 马尔可夫决策过程,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=c683da22f31f42a5
+hc3_baike_a0015,hc3,baike,hc3_baike_qa,ai,chatgpt,val,202,我有一个计算机相关的问题，请用中文回答，什么是 地理信息系统,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=28da7f672fd091bf
+hc3_baike_a0016,hc3,baike,hc3_baike_qa,ai,chatgpt,train,213,我有一个计算机相关的问题，请用中文回答，什么是 串号,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=63f5150a1b917d0b
+hc3_baike_a0017,hc3,baike,hc3_baike_qa,ai,chatgpt,train,194,我有一个信息科学相关的问题，请用中文回答，什么是 电容式触摸屏,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=bbd448ecb58feb45
+hc3_baike_a0018,hc3,baike,hc3_baike_qa,ai,chatgpt,train,219,我有一个信息科学相关的问题，请用中文回答，什么是 搜索策略,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=492f977527e85b3f
+hc3_baike_a0019,hc3,baike,hc3_baike_qa,ai,chatgpt,train,200,我有一个计算机相关的问题，请用中文回答，什么是 操作码,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=485e0c215ca316e4
+hc3_baike_a0020,hc3,baike,hc3_baike_qa,ai,chatgpt,val,196,我有一个计算机相关的问题，请用中文回答，什么是 SunOS,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=57841ee91b5725d0
+hc3_baike_a0021,hc3,baike,hc3_baike_qa,ai,chatgpt,test,361,我有一个计算机相关的问题，请用中文回答，什么是 源代码,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=2c89e3e604b85702
+hc3_baike_a0022,hc3,baike,hc3_baike_qa,ai,chatgpt,train,238,我有一个信息科学相关的问题，请用中文回答，什么是 海上移动卫星系统,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=ddbbd011318a7cba
+hc3_baike_a0023,hc3,baike,hc3_baike_qa,ai,chatgpt,val,237,我有一个计算机相关的问题，请用中文回答，什么是 伪指令,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=11f687fd677403e0
+hc3_baike_a0024,hc3,baike,hc3_baike_qa,ai,chatgpt,train,184,我有一个计算机相关的问题，请用中文回答，什么是 被动强化学习,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=baike; qid=a747a8abfb70b008
+hc3_finance_h0025,hc3,finance,hc3_finance_qa,human,human,test,219,身份证和银行卡一起丢了怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=25620b5f10f06715
+hc3_finance_h0026,hc3,finance,hc3_finance_qa,human,human,train,266,贷款买车有利息的同时还会有手续费吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=85e537e8c1b57d25
+hc3_finance_h0027,hc3,finance,hc3_finance_qa,human,human,val,189,17岁贷款平台,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=be7f91c27a5668a9
+hc3_finance_h0028,hc3,finance,hc3_finance_qa,human,human,train,208,父母怎么才能给子女办理银行卡,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=d0d077062c29d496
+hc3_finance_h0029,hc3,finance,hc3_finance_qa,human,human,train,189,招商初审查征信还是终审查征信呢？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=0572d0ebf463182f
+hc3_finance_h0030,hc3,finance,hc3_finance_qa,human,human,train,180,信用卡没钱还会坐牢么?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=7a7de160fd0eafde
+hc3_finance_h0031,hc3,finance,hc3_finance_qa,human,human,val,420,对公账户如何转私人账户？？？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=b7a40f9536b74a55
+hc3_finance_h0032,hc3,finance,hc3_finance_qa,human,human,train,321,在北*上班的外地人有社保能贷款吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=5a52887480418613
+hc3_finance_h0033,hc3,finance,hc3_finance_qa,human,human,val,210,33####贷款25年利息是5.635%每个月多少钱,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=9ec8d9aff9635b12
+hc3_finance_h0034,hc3,finance,hc3_finance_qa,human,human,train,216,银行利息怎么算,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=f01fc92d7cbe2538
+hc3_finance_h0035,hc3,finance,hc3_finance_qa,human,human,test,434,公司网银转账给个人,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=fa4b5e68b9a7e811
+hc3_finance_h0036,hc3,finance,hc3_finance_qa,human,human,test,239,总共借不到一万,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=b35f30e47740c292
+hc3_finance_h0037,hc3,finance,hc3_finance_qa,human,human,train,226,信用卡用2年可以将以前的逾期记录覆盖掉吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=18e81622680c67d6
+hc3_finance_h0038,hc3,finance,hc3_finance_qa,human,human,train,193,信用卡拒绝记录多久在征信能销,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=2a435b6f5683999d
+hc3_finance_h0039,hc3,finance,hc3_finance_qa,human,human,test,282,鸿发年年保险可以贷款吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=d11c7f986bb11cea
+hc3_finance_h0040,hc3,finance,hc3_finance_qa,human,human,train,197,个人信用贷款那家利息最低了,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=442f9db1a2d34851
+hc3_finance_h0041,hc3,finance,hc3_finance_qa,human,human,val,286,武*第二套房如果买别墅怎么贷款,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=6041973784b092d4
+hc3_finance_h0042,hc3,finance,hc3_finance_qa,human,human,train,215,星期四下午四点跨行转账30万多久才到,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=a2ce40bbd83aa799
+hc3_finance_h0043,hc3,finance,hc3_finance_qa,human,human,train,333,利率怎么算,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=c2bc6f550176ebd9
+hc3_finance_h0044,hc3,finance,hc3_finance_qa,human,human,val,197,招行推荐好友办卡怎么领积分,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=41382adb0e765745
+hc3_finance_h0045,hc3,finance,hc3_finance_qa,human,human,val,328,捷信贷款可靠吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=2704b7c4bd5bd287
+hc3_finance_h0046,hc3,finance,hc3_finance_qa,human,human,test,263,输入身份证查询银行卡,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=3faba8840d1c9674
+hc3_finance_h0047,hc3,finance,hc3_finance_qa,human,human,train,205,信用卡没有逾期被冻结什么意思,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=def0e92ce386b81a
+hc3_finance_h0048,hc3,finance,hc3_finance_qa,human,human,train,260,银行转账迟迟不到账公司会计通过网上银行给我转账发工资，姓名，银行卡号，开户行都没错，为什么超过20小时没收到转账,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=27b20345c08cf3ad
+hc3_finance_a0025,hc3,finance,hc3_finance_qa,ai,chatgpt,val,181,没有房产证可以用公积金贷款装修吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=1d21c290cd1b34b6
+hc3_finance_a0026,hc3,finance,hc3_finance_qa,ai,chatgpt,train,201,dev,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=505973d4c6f71850
+hc3_finance_a0027,hc3,finance,hc3_finance_qa,ai,chatgpt,train,341,17岁如何借500真的急,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=f11f3b534c532196
+hc3_finance_a0028,hc3,finance,hc3_finance_qa,ai,chatgpt,train,271,"已提前还完房贷,过两年才去银行办理解押,银行人说没查到有,怎么办",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=8b9f162411a996d6
+hc3_finance_a0029,hc3,finance,hc3_finance_qa,ai,chatgpt,train,242,信用卡可以电话销户吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=22944ded4fd04c6d
+hc3_finance_a0030,hc3,finance,hc3_finance_qa,ai,chatgpt,train,407,买46万的车首付10万分三年还完每个月还多少,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=7699b5704b448e65
+hc3_finance_a0031,hc3,finance,hc3_finance_qa,ai,chatgpt,train,235,急需三万块钱怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=bcbca970d2081aab
+hc3_finance_a0032,hc3,finance,hc3_finance_qa,ai,chatgpt,train,311,银行卡密码忘记了，要重新改密码银行不予办理怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=e2f8ae81d4dbb0c3
+hc3_finance_a0033,hc3,finance,hc3_finance_qa,ai,chatgpt,train,206,机票打折是怎么算,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=efcb7768aeda796a
+hc3_finance_a0034,hc3,finance,hc3_finance_qa,ai,chatgpt,train,345,信用卡被别人刷了不还怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=a2d622159a298cf2
+hc3_finance_a0035,hc3,finance,hc3_finance_qa,ai,chatgpt,train,336,怎么最快借到4000块,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=43fa2da509fcde75
+hc3_finance_a0036,hc3,finance,hc3_finance_qa,ai,chatgpt,train,290,通金所的理财产品安全吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=5964b2894243d91f
+hc3_finance_a0037,hc3,finance,hc3_finance_qa,ai,chatgpt,train,378,等额本息和等额本金的利息一样多吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=2c192d05efcdd243
+hc3_finance_a0038,hc3,finance,hc3_finance_qa,ai,chatgpt,train,325,半夜急用钱怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=4ccbb6290160d148
+hc3_finance_a0039,hc3,finance,hc3_finance_qa,ai,chatgpt,train,292,招商银行信用卡借款日距离还款日最长多少天,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=64cd8e0a3d4f2b7b
+hc3_finance_a0040,hc3,finance,hc3_finance_qa,ai,chatgpt,train,286,急用钱，网贷都不行怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=826c6e20501ec032
+hc3_finance_a0041,hc3,finance,hc3_finance_qa,ai,chatgpt,train,266,那个银行的信用卡好办需要什么条件,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=d2d23447712a8301
+hc3_finance_a0042,hc3,finance,hc3_finance_qa,ai,chatgpt,train,184,"急用钱,贷款又没有条件贷怎么办",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=d835fc94c0469450
+hc3_finance_a0043,hc3,finance,hc3_finance_qa,ai,chatgpt,train,284,还有就是办卡的手机号码没用了可挂失不,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=a37924039cc9008a
+hc3_finance_a0044,hc3,finance,hc3_finance_qa,ai,chatgpt,train,237,微信提现有什办法早点到帐,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=9cc8cf9e7545d1d0
+hc3_finance_a0045,hc3,finance,hc3_finance_qa,ai,chatgpt,train,194,京速贷是什么,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=279e198a65383dd0
+hc3_finance_a0046,hc3,finance,hc3_finance_qa,ai,chatgpt,train,315,走投无路急用钱怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=20e5b1871066e56c
+hc3_finance_a0047,hc3,finance,hc3_finance_qa,ai,chatgpt,train,287,华泰金融的出借宝放款怎么样？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=322f78d9b65bcf2f
+hc3_finance_a0048,hc3,finance,hc3_finance_qa,ai,chatgpt,val,293,为什么信用卡申请记录突然查不到了,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=finance; qid=df0f87090975c18a
+hc3_law_h0049,hc3,law,hc3_law_qa,human,human,val,182,我一友人在不知情的情况下帮助他的友人找下家转卖了一批钢材，分得40000元的好处费。目前已被刑拘，我们和他亲属该怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=fa8e6134efa6c6cd
+hc3_law_a0049,hc3,law,hc3_law_qa,ai,chatgpt,train,354,请问两人婚后女方找了律师拟了一份经济AA，婚内财产公证的协议，两人都不在户口所在地上班，都是在深圳，请问这样可以签协议吗，需要准备些什么资料，及请律师拟协议，见证的费用共是多少。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=2323f2d19dd6c11e
+hc3_law_a0050,hc3,law,hc3_law_qa,ai,chatgpt,train,270,甲与乙共同开店，而乙方却用假身份签定合同，当天签完合同中午甲方就从银行打进十五万到乙方户头，从此乙方就不见踪影，请问乙方构成合同诈骗了吗？如果构成犯罪，公安机关不受理又是哪种行为？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=ee2864761bbac8e6
+hc3_law_a0051,hc3,law,hc3_law_qa,ai,chatgpt,test,348,商标侵权诉讼的程序是如何?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=48e2aa8e30e28bbf
+hc3_law_a0052,hc3,law,hc3_law_qa,ai,chatgpt,train,196,工伤没有痊愈   在家休养 算医疗期间吗？找大夫开证明 证明买没痊愈 大夫不给开 上述问题怎么解决,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=0dee141072dcbab5
+hc3_law_a0053,hc3,law,hc3_law_qa,ai,chatgpt,train,273,腰椎爆裂骨折，骨髓挫伤，凭几级伤残。腰椎爆裂骨折，骨髓挫伤，凭几级伤残交通事故。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=251c3a8ef2e9e67c
+hc3_law_a0054,hc3,law,hc3_law_qa,ai,chatgpt,train,372,我想咨询一下，我现居住于江苏省句容市房管处的一实用面积为41.6公有住房，目前面临拆迁，可负责拆迁的相关单位工作人员告知我此房属于政府征收不属于拆迁，请问公房拆迁补偿与公房征收补偿有什么区别？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=de20d7f40935c23e
+hc3_law_a0055,hc3,law,hc3_law_qa,ai,chatgpt,train,357,个体户企业聘用退休人员，无任何合同，在下班后突然倒地，后送至医院抢救半月后死亡。在住院期间企业方支付了住院费以及抚恤金。请问时候还来要钱该如何处理,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=5aa9c8bc965e9f0a
+hc3_law_a0056,hc3,law,hc3_law_qa,ai,chatgpt,train,333,本人有一套房，是属于向家坝水电站的移民安置房。房子给我的时候还没有结婚，办理房产证的时候结婚了，但是房产证上没有老婆的名字。请问如果离婚这个房子如果女方要求分割可以吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=6d48264833a16304
+hc3_law_a0057,hc3,law,hc3_law_qa,ai,chatgpt,train,225,我的妻子有精神病，我是否可以就此申请婚姻无效？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=42d54a435e0bed6e
+hc3_law_a0058,hc3,law,hc3_law_qa,ai,chatgpt,train,359,交通事故致使第三者死亡，驾驶人已被拘留，如何取保候审,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=4b70e69cfadc20b8
+hc3_law_a0059,hc3,law,hc3_law_qa,ai,chatgpt,train,317,停工留薪期需要自己去劳动部门申请吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=74df44f69b2380a2
+hc3_law_a0060,hc3,law,hc3_law_qa,ai,chatgpt,val,365,我和我男朋友谈了几年了，到了谈婚论嫁的年纪，但是男方家长父母坚决反对，我该怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=3e9479c68cb2fee2
+hc3_law_a0061,hc3,law,hc3_law_qa,ai,chatgpt,train,232,民事案件证人出庭做了伪证后，让证人写一份情况说明有效力吗？只提及书面的证言可以吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=9b208638f67311da
+hc3_law_a0062,hc3,law,hc3_law_qa,ai,chatgpt,train,239,律师您好我前些日子交了个男朋友我们都住在一起了可是我发现他有家我该怎么维护自己的权益,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=c18a793c35efa7eb
+hc3_law_a0063,hc3,law,hc3_law_qa,ai,chatgpt,train,358,外地非农户女嫁给北京非农户男，户口几年可以进北京,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=1f27734bd4c9be49
+hc3_law_a0064,hc3,law,hc3_law_qa,ai,chatgpt,test,259,租房合同未到期，二房东为按照履约修理设备以及拖沓修理时间，反馈其问题，二房东恶言租客怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=dfe60fb264d9d8a2
+hc3_law_a0065,hc3,law,hc3_law_qa,ai,chatgpt,train,211,发生工伤，个人申请工伤认定，没有证人证言，劳动局不做认定怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=eba782ae20721bd4
+hc3_law_a0066,hc3,law,hc3_law_qa,ai,chatgpt,train,301,"律师您好我姐夫是一搞装修的,在工地上摔了,把右脚骨头甩破了,请问公司该怎么赔付和处理,公司不赔付该怎么办",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=af718d54d009c249
+hc3_law_a0067,hc3,law,hc3_law_qa,ai,chatgpt,train,257,请问离婚时《房产预告登记证》可以作为房产分割凭证吗？是不是和房产证一样的价值。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=6378c0ac7195d71a
+hc3_law_a0068,hc3,law,hc3_law_qa,ai,chatgpt,train,335,水电工一再拖延施工时间，工资提前支付，有偷盗材料行为. 均能提供证据，该怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=130bcdb408b417f7
+hc3_law_a0069,hc3,law,hc3_law_qa,ai,chatgpt,train,229,我去北京朝阳区仲裁委仲裁公司了。当时递交仲裁申请书的时候，由于仲裁委快下班了一再催促，证据方面只暂时提供了劳动合同，不足以证明所有的赔偿申请。请问在仲裁流程中，仲裁委还会再让我提交一次证据吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=98eebc94b6ccee9a
+hc3_law_a0070,hc3,law,hc3_law_qa,ai,chatgpt,val,292,我公司与乌克兰某公司签署谷物进口合同，该合同没有约定适用哪国法律，仅约定如发生争议在英国依据谷物和饲料贸易协会的仲裁规则进行仲裁。那么请问该合同适用哪国法律？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=4cc898d2da86d910
+hc3_law_a0071,hc3,law,hc3_law_qa,ai,chatgpt,train,326,房产证上有三个人的名字，这个房子户口上只有婆婆公公的名字，现在房子要拆迁了，请问拆迁后分的房子有我的份吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=dee0bee490e592a2
+hc3_law_a0072,hc3,law,hc3_law_qa,ai,chatgpt,train,301,我买的商品房，我付了首付了，但是已经1年多了房子都没做出来，现在房价跌了，我有办法可以解决吗，有什么违法权吗。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=law; qid=0ae73b1d2ca800be
+hc3_medicine_h0050,hc3,medicine,hc3_medicine_qa,human,human,train,184,宫颈糜烂要怎么治疗效果更好 宫颈糜烂要怎么治疗效果好,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=1f416ba276538f5a
+hc3_medicine_h0051,hc3,medicine,hc3_medicine_qa,human,human,val,204,盆腔炎治疗比较好的医院有哪些？ 我从来没有得过任何妇科的病，所以我这段期间发觉下体，留有许多黄色的液体，而且味道很大时，我就到医院做了仔细检查。医生说我这是盆腔炎，我现在就想了解一下盆腔炎治疗较好的医院有哪些？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=33ea2283fdcccc9b
+hc3_medicine_h0052,hc3,medicine,hc3_medicine_qa,human,human,train,185,肉芽肿性前列腺炎能治疗吗？ 最近这几天总是觉得上厕所的时候很不舒服，有点疼，平时吧就感觉尿道口有烧灼感，反正就是左立难安，我今年才30岁，不会是得前列腺炎了吧。如果真的是，请问：肉芽肿性前列腺炎能治疗吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=36d167f179b514dc
+hc3_medicine_h0053,hc3,medicine,hc3_medicine_qa,human,human,val,285,小孩哮喘有什么症状？ 无,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=7cdbf170e37c97c8
+hc3_medicine_h0054,hc3,medicine,hc3_medicine_qa,human,human,train,203,"乳腺癌开刀后手臂为什么会肿？ 我觉着很奇怪的是，我前几天刚刚做完乳腺癌开刀手术，但是我现在我的手臂特别的肿，你觉着我委实是太倒霉了。一下医生，乳腺癌来压后,手臂为什么会肿？",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=33a3ca06758d7a87
+hc3_medicine_h0055,hc3,medicine,hc3_medicine_qa,human,human,train,241,治疗风湿性心脏病要用什么药物 得了风湿性心脏病，虽然随身携带速效救心丸，但仍然不放心好了，您好几下风湿性心脏病吃什么药可以救治？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=cbd0f28e68a8857d
+hc3_medicine_h0056,hc3,medicine,hc3_medicine_qa,human,human,train,182,肿瘤是怎么形成的 肿瘤是怎么构成的，是隔代遗传还是外部因素引发的，我有个长辈查出来有良性肿瘤，我会绝不会有呢,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=381a8e83e13b9c41
+hc3_medicine_h0057,hc3,medicine,hc3_medicine_qa,human,human,train,202,儿童急性肠胃炎吃哪些药 本人34岁，最近不知道怎么回事总是感觉恶心想吐，胃部阴阴作痛有时有灼热反酸的症状，去医院看过好了一段时间后又开始犯了，请问儿童急性肠胃炎吃哪些药,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=749af50123395e1d
+hc3_medicine_h0058,hc3,medicine,hc3_medicine_qa,human,human,train,467,我乳头内陷，从小一直都是这样正常吗？ 我乳头内陷，从小一直都是这样。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=a1576287831587b0
+hc3_medicine_h0059,hc3,medicine,hc3_medicine_qa,human,human,train,201,哪种因素会造成骨癌？ 脚疼化验、仔细检查结果：骨癌曾经的救治情况和效果：不怎么样在乎怎样的帮助：查出来病灶,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=623a18705a385e34
+hc3_medicine_h0060,hc3,medicine,hc3_medicine_qa,human,human,train,182,宫颈糜烂一般治疗需要多少钱 我去年结的婚，最近总是肚子小腹疼痛，尤其是来事那几天，很害怕影响生育，而且十分的怕冷，怕寒。请问宫颈糜烂一般治疗需要多少钱,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=db987ea9e4820510
+hc3_medicine_h0061,hc3,medicine,hc3_medicine_qa,human,human,train,241,小脑萎缩应该吃什么东西 79岁老人，最近一段时间，总是感觉头莫名的非常晕，记忆力在快速的上升，小脑萎缩应当吃什么好？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=159f040e9cf4b58b
+hc3_medicine_h0062,hc3,medicine,hc3_medicine_qa,human,human,train,208,子宫肌瘤初期的不适症状是什么 最近一段时间总是觉得小腹很疼，腰也很酸，尤其到了下午真的是太难受了，请问：子宫肌瘤初期症状是什么,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=9035341e320a429f
+hc3_medicine_h0063,hc3,medicine,hc3_medicine_qa,human,human,train,184,宫颈糜烂二度能做微创手术吗 宫颈糜烂二度做微创手术的话。会干扰我以后顺产吗？求解惑,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=3603182b81639199
+hc3_medicine_h0064,hc3,medicine,hc3_medicine_qa,human,human,train,280,癫痫病除了治疗外还要注意什么？ 半年前我被检查出来患上了癫痫，期间一直坚持中药治疗，但是最近感觉身体还不错，就自己断药了，但是这两天居然又开始晕倒了，口吐白沫，不省人事，想去再检查看看。癫痫病除了治疗外还要注意什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=290e32bd1166143e
+hc3_medicine_h0065,hc3,medicine,hc3_medicine_qa,human,human,train,192,摘完环儿以后有宫颈炎能怀孕吗？ 化验、仔细检查结果：轻微宫颈炎我去年结的婚，近总是肚子小腹疼痛，尤其是来事那几天，很害怕影响生育，而且十分的怕冷，怕寒。请问,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=b8003cb703b1ad94
+hc3_medicine_h0066,hc3,medicine,hc3_medicine_qa,human,human,train,202,羊角风对患者的危害是什么 羊角风对患者有何危害？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=5d5f4664a2e60178
+hc3_medicine_h0067,hc3,medicine,hc3_medicine_qa,human,human,test,181,49岁阴道干涩怎么回事 阴道和下面很干,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=29dca71f70f43c52
+hc3_medicine_h0068,hc3,medicine,hc3_medicine_qa,human,human,train,305,怎样治疗缺铁性贫血？ 年底得了胆结石胆汁反流。人消瘦。 2014年五月感觉腿沉重无力。 2015年慢慢感觉上肢也渐无力。做过肌电图。没有问题。2014年中血小板低到3.9万。现在维持在6万左右。曾吃过民间药膏。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=62797d89c54e03f6
+hc3_medicine_h0069,hc3,medicine,hc3_medicine_qa,human,human,train,230,子宫内膜炎治疗哪里好 我去年结的婚，最近总是肚子小腹疼痛，尤其是来事那几天，很害怕影响生育，而且十分的怕冷，怕寒。请问子宫内膜炎治疗哪里好,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=251e3586623027e5
+hc3_medicine_h0070,hc3,medicine,hc3_medicine_qa,human,human,train,217,"血小扳低的原因 主要症状:发病时间:2005年化验检查结果:血小板28,其他血指标基本正常.",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=44eb3bbc7035d45f
+hc3_medicine_h0071,hc3,medicine,hc3_medicine_qa,human,human,train,302,阴囊经常用热水洗对精子有影响吗 无,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=dc6728856e50810f
+hc3_medicine_h0072,hc3,medicine,hc3_medicine_qa,human,human,test,180,尿无力滴白性功能低 尿无力滴白性功能低曾经的治疗情况和效果：无在乎怎样的帮助：康复化验、仔细检查结果无:,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=c609be815c16a25f
+hc3_medicine_h0073,hc3,medicine,hc3_medicine_qa,human,human,train,233,对于青少年癫痫病治疗怎么治 儿子不知晓怎么患上了癫痫病，这个病医生说没生命危险，但是对孩子的交友练习都产生了干扰，癫痫病致使孩子注意力不集中好好的就会出神，我想知道对于青少年癫痫病治疗怎么治呢？ 在乎怎样的帮助：对于青少年癫痫病治疗怎么治呢,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=3f941345e1f73f14
+hc3_medicine_a0073,hc3,medicine,hc3_medicine_qa,ai,chatgpt,val,292,"抗心磷脂抗体阳性,对做试管婴儿有没有影响 我就死因为自己的卵细胞那个存活率不是很高，然后就是导致多年不孕，所以就是去医院准备接受那个人工受精，现在就是要抽血做检查，然后就是查出那个抗心磷脂抗体阳性",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=4f9639342f339c58
+hc3_medicine_a0074,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,303,孩子支原体肺炎多长时间能彻底治好吗？ 约莫的时候就得过支原体，现在又得了，都扎红霉素已经12天了，现在不咳了，那还用在扎吗？ 曾经的治疗情况和效果：7个月的时候也得过支原体肺炎在乎怎样的帮助：今年6岁了，一有病就扎红霉素，对孩子的身体能好吗？挂了12天的点滴了还用在挂吗？现在不咳了,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=746035b9b5f9c850
+hc3_medicine_a0075,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,354,宫颈糜烂要怎么治疗效果更好 宫颈糜烂要怎么治疗效果好,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=1f416ba276538f5a
+hc3_medicine_a0076,hc3,medicine,hc3_medicine_qa,ai,chatgpt,test,298,肺腺癌T2aN1M0IIa期 上肺腺癌:以腺泡样生长方式为主，约40%为鳞屑样生长方式，约3%为微乳头状生长方式;侵及脏层胸膜。支气管末端未见肿瘤。淋巴结转移如下:“支气管旁”1/2，“另送第12组”1/2，“左下叶支气管旁”0/1，“第4组”0/3，“第5组”0/1，“第6组”0/1，“第7组”0/1，“第10组”0/1，“第11组”0/1,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=185f5ff901ceb163
+hc3_medicine_a0077,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,308,什么牌子的奶粉好一些？ 什么牌子的奶粉好一些？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=22ccf462ef0dce2d
+hc3_medicine_a0078,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,302,腰间盘突出和强制性脊柱炎有何区别？ 发病有七年，腰痛，腰直。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=930681b7808e9487
+hc3_medicine_a0079,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,224,哪里治疗宫颈囊肿恢复快？ 我去年结的婚，最近总是肚子小腹疼痛，尤其是来事那几天，很害怕影响生育，而且十分的怕冷，怕寒。请问哪里治疗宫颈囊肿恢复快？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=4e42f896e77cd37a
+hc3_medicine_a0080,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,296,肉芽肿性前列腺炎能治疗吗？ 最近这几天总是觉得上厕所的时候很不舒服，有点疼，平时吧就感觉尿道口有烧灼感，反正就是左立难安，我今年才30岁，不会是得前列腺炎了吧。如果真的是，请问：肉芽肿性前列腺炎能治疗吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=36d167f179b514dc
+hc3_medicine_a0081,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,318,一旦孩子扁桃体炎症会出现哪些症状 我家的孩子是男宝宝，4岁，刚开始，说自己咽东西疼，发现，伴有轻微的咳嗽，同时，一直都有点发烧，请问：一旦孩子扁桃体炎症会出现哪些症状。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=f11408d887eee40e
+hc3_medicine_a0082,hc3,medicine,hc3_medicine_qa,ai,chatgpt,val,279,唐山治疗小儿支气管炎的效果最好？孩子很长 唐山治疗小儿支气管炎的效果最好？孩子很长一段时间的咳嗽了，蛮严重的，也一直在吃药啥的，就是不好！,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=3d8ce303e9d13222
+hc3_medicine_a0083,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,206,三个月前刚流产又怀孕了可以再流产吗 我现在怀孕了，但是最近总是感觉肚子胀痛，而且阴道里面潮湿，有很多血丝在慢慢的流出来，导致流产了，三个月前刚流产又怀孕了可以再流产吗,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=8c6c8ddfa7e26237
+hc3_medicine_a0084,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,314,血液化验时有点轻度贫血哪些食物可以补血？ 您好，我家的宝宝6个月了，血液化验时有点轻度贫血哪些食物可以补血？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=199a758adb7dac85
+hc3_medicine_a0085,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,355,"小腿静脉曲张平时应注意什么和治疗方法 以上小腿血管非常突出,常有腿麻,无知觉情况有偶尔失眠现象,食量据本人谈话可感觉出明显减少.时间或许是在40岁之后吧,不太清楚了,因素或病因可能是因为常期坐着不动引起的,我爸爸以前是汽车司机,常时间坐在驾驶位不动,很少运动,之后只有两到三年没有常坐不动的情况,现在又开始开车了,他表示常有述症状的发生.",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=697c135a6b7314ce
+hc3_medicine_a0086,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,205,乙肝小三阳是否可以停服拉米夫定 病情描述:乙肝，小三阳，服拉米夫定一年，曾经治疗情况和效果:肝功能正常，病毒定量几乎和正常人一样想得到怎样的帮助:因为拉米夫定价格高，吃不起，请问可以停药么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=9bef010cd9294f3f
+hc3_medicine_a0087,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,354,附睾炎有效的治疗方法是啥 左侧睾丸最近总是疼胀，麻烦医生帮助解答一下我这个是啥毛病，附睾炎有效的治疗方法是啥,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=c86b442e65ba1b47
+hc3_medicine_a0088,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,318,心肌炎可以吃哪些药 最近不知道怎么回事总是感觉心脏不舒服，虽然经常吃药控制，但是效果不明显，去医院检查也是吃药，请问心肌炎可以吃哪些药,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=2cc3d3b5c69d155c
+hc3_medicine_a0089,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,232,癫痫患者的发病原因是什么 昨天嫂子和哥哥吵架了，争吵的时候嫂子突然就倒在地上了，而且还口吐白沫的，在哪抽搐，本来好好的，有一两分钟吧，就好了，我妈说可能是癫痫，可是以前并没有这样的情况，去医院检查了一下，真的是癫痫病。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=7a706684e7ba619c
+hc3_medicine_a0090,hc3,medicine,hc3_medicine_qa,ai,chatgpt,val,210,小孩哮喘有什么症状？ 无,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=7cdbf170e37c97c8
+hc3_medicine_a0091,hc3,medicine,hc3_medicine_qa,ai,chatgpt,val,329,那么坐骨神经痛的按摩方法都有这哪些呀? 医生您好，我叔叔患上坐骨神经痛到现在有段时间了，医生说现在没有什么方法或药物能治愈坐骨神经痛，但可以采用按摩的方法来控制病情的发展。那么坐骨神经痛的按摩方法都有这哪些呀?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=ee66f6368de3f565
+hc3_medicine_a0092,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,309,胃病有些严重该怎么办 我患肠易激综合症8年了，用了很多药都无效，去年9月份开始服用黛力新每天2片早上和中午各1片，效果很好，肛门坠胀、腹痛、腹泻这些症状基本缓解。最近我试着把黛力新减成每天1片，但是减量后肠易激综合症就复发。请问向我这种情况还要继续服用黛力新吗？需不需要换药？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=b7315b8c3202286e
+hc3_medicine_a0093,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,203,针对包皮过长应该怎么办 我只是个学生。觉着包皮有点过长。需不需要许多图片？谢谢,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=6f1689b906b64139
+hc3_medicine_a0094,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,263,补钙有什么作用 孩子最近总是哭闹不止，而且不怎么吃饭，请问补钙有什么作用,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=f26fd3ed9cd48136
+hc3_medicine_a0095,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,370,治前列腺炎都有什么好方法 前列腺炎好几年了，并且做彩超有个2厘米的囊肿，小便次数比较勤，怎么办觉得私处很不舒服，那种感觉也无法形容，影响工作和生活非常烦,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=71bbd05ac15fd49c
+hc3_medicine_a0096,hc3,medicine,hc3_medicine_qa,ai,chatgpt,train,275,北京治疗肺癌权威医院是哪家呀？ 2014年6月中旬出现咳嗽，白色的痰。未出现其它的症状。检验里面未发现癌细胞，有淋巴结。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=medicine; qid=39b6bfac864494f5
+hc3_nlpcc_dbqa_h0074,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,237,路易斯安那州立大学如何翻译？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=f410e82ba98af11a
+hc3_nlpcc_dbqa_h0075,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,392,波兰议会王国首都位于哪里？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=5413054d6c26e8c9
+hc3_nlpcc_dbqa_h0076,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,185,美国参谋长联席会议主席现在是谁在任职？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=539322f804bcd6ca
+hc3_nlpcc_dbqa_h0077,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,365,汉斯·亚当二世的全名是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=b2a47c5265693210
+hc3_nlpcc_dbqa_h0078,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,val,315,纽约市立大学柏鲁克分校有哪些学位？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=475705678b768c8f
+hc3_nlpcc_dbqa_h0079,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,208,卡迪夫都会大学共有多少个学院？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=0b346b659037545d
+hc3_nlpcc_dbqa_h0080,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,test,276,香港路德会增城兆霖学校于何时建立？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=e582f7a69696c246
+hc3_nlpcc_dbqa_h0081,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,315,刘瑜现任的职位有哪些？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=45b2cf6d218d499c
+hc3_nlpcc_dbqa_h0082,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,test,187,万圣节前夜用英文怎么说？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=1a7b19615a5cd38c
+hc3_nlpcc_dbqa_h0083,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,val,456,图卢兹大学联盟的成员有哪些？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=3c99a0d1fe550fd6
+hc3_nlpcc_dbqa_h0084,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,263,中国人民解放军第二炮兵工程大学曾用名是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=6f156b7ba1f91fee
+hc3_nlpcc_dbqa_h0085,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,val,244,怀化市第三中学获得过哪些荣誉称号？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=2b69fbe6a8feda6c
+hc3_nlpcc_dbqa_h0086,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,332,杜兰大学共有几个学院，每个学院的中英文名分别是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=7765ddad7bec621a
+hc3_nlpcc_dbqa_h0087,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,492,西澳大学一共有几个学院、中英文名称分别是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=185cbf31d8682917
+hc3_nlpcc_dbqa_h0088,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,196,罗浮堡大学有哪些知名校友？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=f2aff53274473f4a
+hc3_nlpcc_dbqa_h0089,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,198,内蒙古医科大学丰富的教学资源主要体现在哪？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=7d84f26a0f73a7c8
+hc3_nlpcc_dbqa_h0090,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,290,布朗大学的译名是？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=18f6a1224fab94ec
+hc3_nlpcc_dbqa_h0091,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,271,武汉科技大学的师资力量怎么样？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=077a65daaef45c42
+hc3_nlpcc_dbqa_h0092,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,319,布莱顿大学艺术与设计方面的科研能力怎么样？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=1279636abf84059d
+hc3_nlpcc_dbqa_h0093,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,180,桂林市内有哪些中学？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=f2980a38e06e6db6
+hc3_nlpcc_dbqa_h0094,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,236,艾资哈尔大学至今一共有多少个学院？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=1e478c066b311ed0
+hc3_nlpcc_dbqa_h0095,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,200,人们为什么要留学？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=ebfe9796cd92a12b
+hc3_nlpcc_dbqa_h0096,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,217,鲁能海蓝金岸项目占地多少面积？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=9a906b3420088dd2
+hc3_nlpcc_dbqa_h0097,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,human,human,train,180,西南大学的学科建设如何？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=8c2eb5c0d27ae746
+hc3_nlpcc_dbqa_a0097,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,359,普通小学教室有哪几种？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=8d6329977ec0a948
+hc3_nlpcc_dbqa_a0098,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,268,新加坡教育一共划分几个阶段？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=58de1cecdca248aa
+hc3_nlpcc_dbqa_a0099,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,248,全球青年领袖会议中青年人都是什么年龄段的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=54df5d987fa6c072
+hc3_nlpcc_dbqa_a0100,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,335,晚清时期d协理大臣是谁？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=8d2e52246eb8120c
+hc3_nlpcc_dbqa_a0101,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,272,要任命台北市私立开南高级商工职业学校的校长，须符合什么要求？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=e0149ddce0bee75c
+hc3_nlpcc_dbqa_a0102,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,198,独立中学的办学宗旨是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=f9cf9dfa9e090a36
+hc3_nlpcc_dbqa_a0103,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,244,北京市十一学校的前身是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=1e6a3a571b2bd4fa
+hc3_nlpcc_dbqa_a0104,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,263,大恒女子短期大学如何翻译？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=404d04df31c6684f
+hc3_nlpcc_dbqa_a0105,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,val,305,野鸡大学区别于合法院校的最显著特点是什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=bfbb2e2680ac32d6
+hc3_nlpcc_dbqa_a0106,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,202,东海大学实习农牧场生产的牛乳主要卖给什么人？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=d2fdb5f7950a02ef
+hc3_nlpcc_dbqa_a0107,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,206,什么是西学东渐？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=d4ce7b5fed4a9dcc
+hc3_nlpcc_dbqa_a0108,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,499,科索沃有哪些大学？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=e7a87376b2c35a50
+hc3_nlpcc_dbqa_a0109,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,399,国家发展研究院首任院长由谁担任？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=740ebecb299002a5
+hc3_nlpcc_dbqa_a0110,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,214,乱舞黑暗降临 v1.0正式版怎么读？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=22ade4d00b8a7954
+hc3_nlpcc_dbqa_a0111,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,211,制作莲藕猪脚花生汤需要什么食材？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=47b61ced13dc3dd5
+hc3_nlpcc_dbqa_a0112,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,627,越南考古学院和同文岩石高原地质公园管委会的干部在河江省发现了什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=64273bc0e145b7ca
+hc3_nlpcc_dbqa_a0113,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,246,功力电子学什么时候被引进？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=4e329757bc1d0296
+hc3_nlpcc_dbqa_a0114,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,190,阿灵顿高级中学开办新高中的资金问题怎么解决的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=580968c587d972d5
+hc3_nlpcc_dbqa_a0115,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,223,新北市天主教恒毅高级中学校徽象征什么精神？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=ed78607137978d73
+hc3_nlpcc_dbqa_a0116,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,286,启思中学如何翻译？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=c2353563d3a72cf5
+hc3_nlpcc_dbqa_a0117,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,318,长春大学下设几个学院？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=b845025b2767ca49
+hc3_nlpcc_dbqa_a0118,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,205,澳门威尼斯人会议展览中心由哪四部分组成？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=f2fded2496128a36
+hc3_nlpcc_dbqa_a0119,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,test,338,西安市工业和信息化委员会下的办公厅负责哪些职责？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=4824e1d9531a183c
+hc3_nlpcc_dbqa_a0120,hc3,nlpcc_dbqa,hc3_nlpcc_dbqa_qa,ai,chatgpt,train,348,中国图书馆分类法中包含哪些年代？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=nlpcc_dbqa; qid=02db9bab19e8dfa5
+hc3_open_qa_h0098,hc3,open_qa,hc3_open_qa_qa,human,human,train,199,如何看待KAI和郑秀晶分手？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=7054a5ba872d3bc6
+hc3_open_qa_h0099,hc3,open_qa,hc3_open_qa_qa,human,human,train,192,为什么《缘之空》火得这么持久？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=9feba6a23508b86f
+hc3_open_qa_h0100,hc3,open_qa,hc3_open_qa_qa,human,human,train,197,如何评价新电影《百团大战》？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=17e8e4a49ebaf588
+hc3_open_qa_h0101,hc3,open_qa,hc3_open_qa_qa,human,human,train,203,全峰快递到底有多慢？RT,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=5f343c20fa216458
+hc3_open_qa_h0102,hc3,open_qa,hc3_open_qa_qa,human,human,val,198,做汽车销售是一种什么样的体验？也认识一些汽车销售，问他们干这行觉得怎么样，有的说还行，有的说比较悲催，累成狗。但也挺别人说过汽车销售收入还是很高的，经常5位数没问题。我开始凌乱了，求解答。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=eeca212502569b7e
+hc3_open_qa_h0103,hc3,open_qa,hc3_open_qa_qa,human,human,train,192,银行在做风控时尽调中有哪些专业话术？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=a704e708fa6344ef
+hc3_open_qa_h0104,hc3,open_qa,hc3_open_qa_qa,human,human,test,195,为什么成人网站在中国是非法的？诸如某社区等等，他们的管理人员很多是外籍，好像国外的法律对这些没有管制，而网站的国内维护人员就会被抓，为什么在其他国家合法的的东西在中国要看做洪水猛兽呢？像美国，日本等等国家，只要用户自己确认本人已成年就可以登入，中国是否可以通过某些方式将其规范化，合法化呢（就像美国的电影分级制度）？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=a84d1477c09523eb
+hc3_open_qa_h0105,hc3,open_qa,hc3_open_qa_qa,human,human,train,196,关于微博上黄金蟒吞小奶狗怎么看待这件事？<img data-rawwidth,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=eae5c7f329c0dd68
+hc3_open_qa_h0106,hc3,open_qa,hc3_open_qa_qa,human,human,train,196,记者是否应该在报道中加入个人观点？如：,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=55f021be4d5df9f9
+hc3_open_qa_h0107,hc3,open_qa,hc3_open_qa_qa,human,human,train,190,世界上治疗癌症最好的医院是哪家？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=2ec0d5548001ede2
+hc3_open_qa_h0108,hc3,open_qa,hc3_open_qa_qa,human,human,train,202,微信的点赞在营销上有什么意义？不能传播，不能为品牌背书。玩法新奇获得报道之外，还有什么意义？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=63715448376b6588
+hc3_open_qa_h0109,hc3,open_qa,hc3_open_qa_qa,human,human,val,195,动车可不可以取消商务座和一等座，多设二等座？有的时候经常买不到票，有票的时候也是一等座和商务座，难以置信的昂贵呢。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=c75b92a68573fc6f
+hc3_open_qa_h0110,hc3,open_qa,hc3_open_qa_qa,human,human,train,196,有没有可能发明一种青春痘疫苗，在青少年青春期之前注射，等到青春期时就不会长青春痘了？或者现在已经有了结果。如果没有，未来理论上可能实现吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=f6c649a1e18d6739
+hc3_open_qa_h0111,hc3,open_qa,hc3_open_qa_qa,human,human,train,199,特长出众是种什么体验？镜像问题：,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=c8598a0586f03809
+hc3_open_qa_h0112,hc3,open_qa,hc3_open_qa_qa,human,human,train,207,关于即兴音阶的练习方法？<a data-hash,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=cad0aeea850d0849
+hc3_open_qa_h0113,hc3,open_qa,hc3_open_qa_qa,human,human,test,194,为什么采用京杭大运河而不用海运？大家都知道京杭大运河的工程代价极大，而京杭大运河距离东部海岸线并不遥远，为什么不采用海运的方式解决南粮北运的问题？兼问中国隋唐海运技术状态。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=a1e3724845025aed
+hc3_open_qa_h0114,hc3,open_qa,hc3_open_qa_qa,human,human,train,196,如何评价张艺兴《守望Relax》初舞台？链接：,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=5d78e0eef628fb8b
+hc3_open_qa_h0115,hc3,open_qa,hc3_open_qa_qa,human,human,train,198,为什么会觉得一首歌的旋律很low？是哪些因素造成的？比如凤凰传奇的歌，不能说它的旋律难听，但就是觉得格调不高，同样是大白话，hey jude就显得逼格较高，是什么原因造成的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=144468077d7c03f0
+hc3_open_qa_h0116,hc3,open_qa,hc3_open_qa_qa,human,human,train,198,美国人的无聊都在哪些方面？有时候看到美国一些垃圾电影，感觉美国人的精神世界也有很多无聊。难道美国人都活的很充实吗？他们都有哪些无聊的生活？为什么,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=e4d75c46985e01a0
+hc3_open_qa_h0117,hc3,open_qa,hc3_open_qa_qa,human,human,test,207,来到问答社区之后，觉得我朋友圈的人都太LOW了，怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=5b2078aa948498e0
+hc3_open_qa_h0118,hc3,open_qa,hc3_open_qa_qa,human,human,train,205,坦克世界新手有什么必须知道的知识或术语？如题,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=1e6f8786fb91b2ed
+hc3_open_qa_h0119,hc3,open_qa,hc3_open_qa_qa,human,human,val,192,从经营角度讲恒大足球为什么能取得这样的成功？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=032766373e2c83ae
+hc3_open_qa_h0120,hc3,open_qa,hc3_open_qa_qa,human,human,train,191,女生被搭讪的时候心理活动是怎样的？-,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=101293a72193cdf8
+hc3_open_qa_h0121,hc3,open_qa,hc3_open_qa_qa,human,human,train,198,关于广州，你印象最深的是什么？本问题已被收录至,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=0623f46cd4c488d9
+hc3_open_qa_a0121,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,280,裤子沾上了车油[悲伤]要怎么洗掉？[疑问],Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=9a382b340079edbe
+hc3_open_qa_a0122,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,194,王思聪能变身为下一个钢铁侠吗？想象下 王思聪 投入大量资金 研发科技 最高能达到哪些成绩？ 能达到与钢铁侠类似的水平吗1.资金无限2.从科技生物水平对比,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=60ff94452d7f23aa
+hc3_open_qa_a0123,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,183,2016年你心目中的最佳手机游戏是哪些？相关问题：,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=770feade38e97906
+hc3_open_qa_a0124,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,210,网站为什么不开放可以把坏了的东西修复好的道具呢？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=1751bbfd1c5fdf52
+hc3_open_qa_a0125,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,231,想买名牌好，可能吗？帮忙推荐一下？ 只有200元想买名牌好手机，可能吗？帮忙推荐一下？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=5f13cd73613a0938
+hc3_open_qa_a0126,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,val,552,怎么把.pdf格式的文件内容转存成.txt格式啊？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=77d6ea4c0162506f
+hc3_open_qa_a0127,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,508,有哪些值得推荐的建筑公开课？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=1dcd24353d027b56
+hc3_open_qa_a0128,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,1129,scp基金会中scp-001到底是啥？scp-001未解之锁：,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=6d23ea300bde0a1f
+hc3_open_qa_a0129,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,val,234,怎么看待郭敬明在《最强大脑》对星际迷航、钢管丛林项目的打分？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=982e06e6316a0789
+hc3_open_qa_a0130,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,278,问什么伊拉克叙利亚难民不去迪拜沙特卡塔尔这些国家？问什么伊拉克叙利亚难民不去迪拜沙特卡塔尔这些国家？这些国家不是阿拉伯兄弟国家吗？而且离的不是更近吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=88fd0d77ba5eb7f5
+hc3_open_qa_a0131,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,212,都说人为自己而活，这是不是体现了人性自私的一面？有时不顾他人感受，只图自己快乐，是不是也符合为自己而活,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=4b3dd36107c8c081
+hc3_open_qa_a0132,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,202,什么是移动梦网进入这个要钱的吗?还是计流量的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=24b3b92eb8728c7a
+hc3_open_qa_a0133,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,359,游戏伴侣不玩了，我怎么能和他解除伴侣关系呢,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=c64efd0c420dd332
+hc3_open_qa_a0134,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,val,221,都说cp离不开脑补，有没有什么根据现实的脑补让你觉得你cp真实到让人害怕？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=19156d575d89e2d1
+hc3_open_qa_a0135,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,217,你给我的是包不是补丁啊?升级包就是补丁吗? 你给我的是升级包不是补丁啊?升级包就是补丁吗?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=576dfc2580ca6b72
+hc3_open_qa_a0136,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,208,双动手枪的问题。把弹匣往里一推，扳倒击锤就可以打吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=95de31e8f27faec5
+hc3_open_qa_a0137,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,317,值得把正版卡巴斯基换成360杀毒吗？被卡巴斯基卡得烦死了。天天看360杀毒自吹自擂，有点心动了，值得把正版卡巴斯基换成 360 杀毒吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=b96f6065fb103302
+hc3_open_qa_a0138,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,351,国内除了川藏线外还有那些好的骑行路线？最好是自然风景好的。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=cb9ec343831693d5
+hc3_open_qa_a0139,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,test,380,流畅的运行Rhino，CAD，分析软件，等建筑设计电脑配置?台式机。谢谢--电脑硬件更新快，码上更新日期2015-05-16--用上专业显卡吗？我知道工作站不错，但是自己配电脑，有更好的效果吗？谢谢。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=16e709281a180d6b
+hc3_open_qa_a0140,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,231,玩密室逃脱或恐怖解谜RPG需要掌握哪些知识点？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=16f70c2089ffcbc5
+hc3_open_qa_a0141,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,622,"喜欢听乐曲的女,性格是怎么样的? 喜欢听乐曲的女孩子,性格是怎么样的?",Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=d9f5af2aeb76bfd8
+hc3_open_qa_a0142,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,368,战争中，怎么分辨敌方人员是真投降而不是诈降？举个例子，抗日时期，有很多国军率部投敌。日军怎么判断其是否会倒戈，或者说日军采取了什么措施来防止伪军倒戈？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=dba0275a7c7690ad
+hc3_open_qa_a0143,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,test,377,2013-2015年间有哪些事件在未来会被认为是重要历史事件？比如说中国一路一带成立亚投行俄罗斯危机叙利亚危机伊斯兰国等等。,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=b303d1e9d8bfa475
+hc3_open_qa_a0144,hc3,open_qa,hc3_open_qa_qa,ai,chatgpt,train,244,我和女都没什么话说，怎么和女孩子沟通啊 和人聊天我和女孩子都没什么话说，怎么和女孩子沟通啊,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=open_qa; qid=f0569b0e6c08c355
+hc3_psychology_h0122,hc3,psychology,hc3_psychology_qa,human,human,train,280,我总是过不去流产的事情，怎么办?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=6388f70b376c5209
+hc3_psychology_h0123,hc3,psychology,hc3_psychology_qa,human,human,val,263,男友家境不好，没有物质的爱情是否该继续？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=8f6a9a46a6e09459
+hc3_psychology_h0124,hc3,psychology,hc3_psychology_qa,human,human,train,845,30岁大龄剩女，感情不顺，压力很大很累很孤独,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=7d73a6d99732c841
+hc3_psychology_h0125,hc3,psychology,hc3_psychology_qa,human,human,test,215,跟父亲关系不好有代沟，该怎么面对老是催生的他？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=b88c4c2175c37826
+hc3_psychology_h0126,hc3,psychology,hc3_psychology_qa,human,human,train,285,没有耐心，一点小事就暴躁，记忆力减退，我是病了吗？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=1d31cefaa87ea2f2
+hc3_psychology_h0127,hc3,psychology,hc3_psychology_qa,human,human,train,367,男友花钱不计较，但就是不愿送我礼物，这是什么心理？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=f2b3ee30f7872c3b
+hc3_psychology_h0128,hc3,psychology,hc3_psychology_qa,human,human,train,248,淫妻癖和恋母情结之间有关联吗？具体表现症状有什么？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=caa6f11420300dab
+hc3_psychology_h0129,hc3,psychology,hc3_psychology_qa,human,human,test,281,17岁女，去年玩手机染上手淫，一直压在心里怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=e5015e054f9abf10
+hc3_psychology_h0130,hc3,psychology,hc3_psychology_qa,human,human,train,188,即将迈入婚姻，可是还是介意男朋友的外貌?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=485ae999042443d8
+hc3_psychology_h0131,hc3,psychology,hc3_psychology_qa,human,human,train,199,男友很散漫，不正经找工作，我该怎么帮助他转变？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=a8610bd04dec9c9e
+hc3_psychology_h0132,hc3,psychology,hc3_psychology_qa,human,human,train,263,男友出轨被发现，现在要和我决裂，我要怎么办？?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=05b60a2f8090526f
+hc3_psychology_h0133,hc3,psychology,hc3_psychology_qa,human,human,train,459,习得性无助，家人朋友伤了我的自尊心，不优秀怎么活？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=7ef5d2fb36f2b3dd
+hc3_psychology_h0134,hc3,psychology,hc3_psychology_qa,human,human,train,193,从小就在无时无刻的批评声中长大的人会怎么样?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=6cb469e51c78c9a1
+hc3_psychology_h0135,hc3,psychology,hc3_psychology_qa,human,human,train,253,咨询师和来访者最感动的瞬间是怎样的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=e1cd5bac19642875
+hc3_psychology_h0136,hc3,psychology,hc3_psychology_qa,human,human,train,219,各位咨询师们，你们为什么会选择学习心理咨询?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=282ee1948771c0c5
+hc3_psychology_h0137,hc3,psychology,hc3_psychology_qa,human,human,train,327,做一点事情就放松然后开始拖延，好心累怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=37bc9711da1424a4
+hc3_psychology_h0138,hc3,psychology,hc3_psychology_qa,human,human,train,187,我为什么什么都做不好?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=bca0d09b005ff5e1
+hc3_psychology_h0139,hc3,psychology,hc3_psychology_qa,human,human,train,422,七年级孩子，因为数学不好经常哭，怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=2b30a3c4e67eccba
+hc3_psychology_h0140,hc3,psychology,hc3_psychology_qa,human,human,train,434,小学时遭受校园暴力，我现在害怕他们会再欺负我？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=7c35ac699a4093d3
+hc3_psychology_h0141,hc3,psychology,hc3_psychology_qa,human,human,train,252,马上高三了，和男友住在一起，害怕怀孕了该怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=b44a10f8fa35452b
+hc3_psychology_h0142,hc3,psychology,hc3_psychology_qa,human,human,train,326,重度抑郁和焦虑，害怕这个世界，怎么才能获得勇气？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=8ec1ea1dcd337fdd
+hc3_psychology_h0143,hc3,psychology,hc3_psychology_qa,human,human,train,209,30岁，心理承受力差，喜欢宅，不能抗压怎么改变？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=a2a187c85ce38f84
+hc3_psychology_h0144,hc3,psychology,hc3_psychology_qa,human,human,train,453,我是个没有北京户口的妈妈 硕士刚毕业时因,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=0b182ee3c10485ab
+hc3_psychology_h0145,hc3,psychology,hc3_psychology_qa,human,human,train,479,觉得自己什么优点都没有，努力也没有了意义怎么办,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=8af2d2274d3e9669
+hc3_psychology_a0145,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,276,不敢看医生，我该怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=86a694e5d1212ad6
+hc3_psychology_a0146,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,329,如何判断到底是不是抑郁？?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=11cc6c71da099896
+hc3_psychology_a0147,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,183,人可以自己实现成长，那是否可以避免建立亲密关系？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=1a2db070b47c393b
+hc3_psychology_a0148,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,282,如何应对自负傲慢的人？?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=338ae670d9b09028
+hc3_psychology_a0149,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,352,打算分手却怀孕了，如何照顾好她，同时将伤害降低？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=033cb51fb23c179e
+hc3_psychology_a0150,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,270,对亲密关系有极端厌恶感，怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=724e931b4f6e10e9
+hc3_psychology_a0151,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,246,做一点事情就放松然后开始拖延，好心累怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=37bc9711da1424a4
+hc3_psychology_a0152,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,345,适应不了工作环境，上班十多天没事做，很迷茫怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=1e027fbff131d000
+hc3_psychology_a0153,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,669,7岁时母亲自杀，亲人都嫌弃我虐待我，想自杀怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=fa1520fb59b720a2
+hc3_psychology_a0154,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,269,常回忆起父亲对我的谩骂，要怎么摆脱童年创伤？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=baea9591b76c5b96
+hc3_psychology_a0155,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,366,孩子厌学，初二开学只上了三天？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=793bb8bbc630808c
+hc3_psychology_a0156,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,1101,“你不成功是因为你不努力”是一个伪命题吗？?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=4ce6c9a3527de66b
+hc3_psychology_a0157,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,349,抑郁症，父母和亲戚的过分关心让我很痛苦,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=9ea0133bdd9126cd
+hc3_psychology_a0158,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,272,和真正的咨询师对话感觉是怎么样的？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=e196edf53efb50de
+hc3_psychology_a0159,hc3,psychology,hc3_psychology_qa,ai,chatgpt,val,194,男友不是第一次，我自己是第一次，内心很不平衡,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=59945eb254e082b5
+hc3_psychology_a0160,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,282,三十多了，怕黑怕鬼，不敢一个人睡怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=7ef72c5814dc64f0
+hc3_psychology_a0161,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,277,为什么自己极度讨厌相亲,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=6d817eae3a7024ce
+hc3_psychology_a0162,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,332,和老公吵架，动不动就互相伤害，很痛苦怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=6aab4fe256106ef0
+hc3_psychology_a0163,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,320,沉迷壹心理不可自拔，总是去看有没有新通知怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=90b5f42310617078
+hc3_psychology_a0164,hc3,psychology,hc3_psychology_qa,ai,chatgpt,test,351,在人多的场合讲话容易发抖紧张,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=c1a4fca637cec013
+hc3_psychology_a0165,hc3,psychology,hc3_psychology_qa,ai,chatgpt,val,345,父母对我事事干涉，让我很烦怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=7f56845ebd25078d
+hc3_psychology_a0166,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,293,性格内向敏感，不能集中注意力，怎样缓解这种情况?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=cb65f9d8973f9f0e
+hc3_psychology_a0167,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,248,男朋友有赌钱要不要分手？?,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=c54f9c76b31f4302
+hc3_psychology_a0168,hc3,psychology,hc3_psychology_qa,ai,chatgpt,train,307,经常工作半年左右就想换工作，我该怎么办？,Hello-SimpleAI/HC3-Chinese CC-BY-SA; domain=psychology; qid=82f9cabcaa2539a5
+jd_real_001,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,196,网络工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_002,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,438,实施运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_003,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,268,IDC数据中心服务器运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_004,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,282,ERP文员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_005,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,224,运行维护工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_006,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,317,商务助理,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_007,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,365,商务外勤专员（急）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_008,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,126,IT运维安全工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_009,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,794,研发专员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_010,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,543,测评工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_011,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,315,个人信息保护合规审计师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_012,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,154,网管片区负责人,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_013,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,436,民宿主理人,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_014,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,241,云计算工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_015,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,454,舆情分析师（综合岗）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_016,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,134,设备运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_017,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,446,IT运维(2026.12),脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_018,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,304,数据合规工程师（数据合规方向）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_019,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,860,IT运维工程师（Java开发）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_020,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,189,后台软件管理员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_021,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,223,医疗技术支持工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_022,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,131,软件工程师助理,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_023,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,145,软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_024,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,540,嵌入式软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_025,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,312,综合管理部副部长,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_026,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,180,环保运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_027,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,181,DSR,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_028,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,503,信息管理员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_029,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,179,IT管培生,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_030,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,251,单片机软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_031,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,262,技术支持/软件实施工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_032,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,263,服务人员1,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_033,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,192,软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_034,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,592,信息系统监理工程师（软件方向）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_035,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,388,网络安全服务工程师（密码测评岗）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_036,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,184,HCIA/CCNA网络技术工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_037,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,181,一、C语言软件研发工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_038,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,606,软件交付运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_039,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,291,软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_040,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,136,软件工程师助理,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_041,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,773,商务部政企服务,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_042,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,398,IDC数据中心服务器运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_043,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,1799,管培生（AI应用工程师方向）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_044,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,259,自动化设备软件工程师（嵌入式软件开发工程,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_045,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,458,生信工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_046,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,261,IT运维技术专员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_047,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,651,技术支持/维护工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_048,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,396,AI软体工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_049,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,230,运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_050,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,278,运维工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_051,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,516,信息网络专员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_052,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,859,网络工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_053,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,215,飞控软件工程师,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_054,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,898,机器人运营客服主管,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_055,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,863,销售经理,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_056,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,1380,IT项目管理（技术类岗位）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_057,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,250,网络安全运维工程师（示例）,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_058,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,185,系统管理员,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_059,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,513,数智化规划与治理岗,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+jd_real_060,jd_real,job_description,招聘启事（高度模板化人类文本）,human,human,ood_stress,147,运维专员IT,脱敏后的公开招聘信息（国家人社部招聘网站），仅保留岗位文本
+llm_campus_comment_01,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,946,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_02,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,955,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_03,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,906,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_04,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,652,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_05,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,946,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_06,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,955,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_07,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,906,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_campus_comment_08,llm_generated,campus_comment,校园话题评论/议论文,ai,deepseek-flash,ood_gen,652,请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_01,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1367,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_02,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1333,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_03,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,838,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_04,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1149,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_05,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1367,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_06,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1333,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_07,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,838,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_book_review_08,llm_generated,book_review,读书/观后感,ai,deepseek-flash,ood_gen,1149,请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_01,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,832,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_02,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,458,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_03,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,762,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_04,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,660,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_05,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,832,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_06,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,458,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_07,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,762,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_event_news_08,llm_generated,event_news,校园活动新闻/通知稿,ai,deepseek-flash,ood_gen,660,请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_01,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,1021,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_02,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,742,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_03,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,917,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_04,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,1072,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_05,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,1021,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_06,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,742,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_07,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,917,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_tech_popular_08,llm_generated,tech_popular,科普/技术介绍,ai,deepseek-flash,ood_gen,1072,请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_01,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,838,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_02,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,461,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_03,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,517,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_04,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,702,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_05,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,838,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_06,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,461,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_07,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,517,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_self_intro_08,llm_generated,self_intro,求职/升学自我介绍,ai,deepseek-flash,ood_gen,702,请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_01,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,699,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_02,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,386,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_03,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,505,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_04,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,183,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_05,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,699,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_06,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,386,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_07,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,505,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料
+llm_daily_email_08,llm_generated,daily_email,日常邮件/书信,ai,deepseek-flash,ood_gen,183,请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。,DeepSeek deepseek-flash 按教学提示词生成的实验语料

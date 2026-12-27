@@ -1,0 +1,72 @@
+{
+  "random_seed": 20261227,
+  "language": "zh-CN",
+  "hc3": {
+    "url": "https://hf-mirror.com/datasets/Hello-SimpleAI/HC3-Chinese/resolve/main/all.jsonl",
+    "raw_file": "data/raw/hc3_all.jsonl",
+    "per_class_per_domain": 24,
+    "min_chars": 180,
+    "max_chars": 1200,
+    "split_ratios": {"train": 0.70, "val": 0.15, "test": 0.15}
+  },
+  "jd": {
+    "source_csv": "data/raw/jd_human_sample.csv",
+    "n_samples": 60,
+    "note": "从上个项目已脱敏的真实招聘 JD 中分层抽样，作为高度模板化人类文本的误报压力集"
+  },
+  "llm": {
+    "provider": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "judge_model": "deepseek-flash",
+    "temperature_gen": 0.9,
+    "temperature_judge": 0.0,
+    "max_tokens": 1400,
+    "timeout_sec": 120,
+    "max_retries": 4,
+    "cache_dir": "data/interim/llm_cache"
+  },
+  "llm_essays": {
+    "n_per_genre": 8,
+    "min_chars": 320,
+    "max_chars": 620,
+    "genres": [
+      {"key": "campus_comment", "name": "校园话题评论/议论文", "prompt": "请以大学生课程作业的口吻，就“大学生是否应该强制参加早自习”写一篇评论文章，要有明确观点、两到三个分论点和总结。"},
+      {"key": "book_review", "name": "读书/观后感", "prompt": "请写一篇《活着》（余华）的读后感，概述情节并结合个人经历谈三点感悟。"},
+      {"key": "event_news", "name": "校园活动新闻/通知稿", "prompt": "请为某学院举办的“网络安全宣传周”系列活动写一篇校园新闻稿，包含活动背景、三个活动环节、师生反响和结尾展望。"},
+      {"key": "tech_popular", "name": "科普/技术介绍", "prompt": "请写一篇科普短文，向文科生通俗解释“大语言模型为什么会产生幻觉”，包含定义、原因分析和应对建议。"},
+      {"key": "self_intro", "name": "求职/升学自我介绍", "prompt": "请为一名网络空间安全专业应届生写一段求职自我介绍，包含专业背景、两段实践经历、技能和职业意向。"},
+      {"key": "daily_email", "name": "日常邮件/书信", "prompt": "请以学生身份给班主任写一封邮件，说明因参加学科竞赛决赛需请假三天，并说明补课安排与承诺。"}
+    ]
+  },
+  "attacks": {
+    "synonym_rate": 0.14,
+    "colloquial_sentence_rate": 0.18,
+    "typo_char_rate": 0.008,
+    "restructure_max_splits": 4,
+    "llm_paraphrase_n": 96,
+    "note": "所有攻击仅用于检测器鲁棒性对照实验，参数固定并记录，保证可复现"
+  },
+  "detectors": {
+    "calibrate_fpr": 0.10,
+    "tfidf_max_features": 40000,
+    "rf_trees": 400,
+    "hf_model": "Hello-SimpleAI/chatgpt-detector-roberta-chinese",
+    "hf_endpoint": "https://hf-mirror.com",
+    "hf_max_length": 384,
+    "judge_subset_per_class": 40,
+    "judge_attack_conditions": ["original", "synonym", "colloquial", "llm_paraphrase"]
+  },
+  "watermark": {
+    "vocab_size": 20000,
+    "gamma": 0.5,
+    "delta": 2.0,
+    "z_threshold": 4.0,
+    "lengths": [50, 100, 200, 400],
+    "edit_rates": [0.0, 0.05, 0.10, 0.20, 0.30, 0.40],
+    "n_trials": 200,
+    "key": "educational-kgw-repro-key-v1"
+  },
+  "bootstrap_n": 1000,
+  "min_text_chars_for_detection": 40
+}

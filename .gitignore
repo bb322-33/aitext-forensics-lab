@@ -1,0 +1,26 @@
+# 密钥与环境变量
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 大体量原始下载（保留下载脚本，不提交 21MB 原始语料）
+data/raw/hc3_all.jsonl
+data/interim/llm_cache/
+data/interim/*.log
+
+# 模型产物
+outputs/models/*.pkl
+outputs/models/*.bin
+
+# 系统/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

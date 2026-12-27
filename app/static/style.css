@@ -1,0 +1,66 @@
+:root {
+  --blue: #2563eb; --ink: #1f2937; --muted: #6b7280; --line: #e5e7eb;
+  --green: #0f9d58; --yellow: #d97706; --orange: #ea580c; --red: #dc2626;
+  --bg: #f6f7fb; --card: #ffffff;
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.65; }
+header.nav { background:#111827; color:#fff; padding:14px 28px; display:flex;
+  align-items:center; gap:22px; flex-wrap:wrap; }
+header.nav .brand { font-weight:700; font-size:17px; }
+header.nav a { color:#cbd5e1; text-decoration:none; font-size:14px; }
+header.nav a:hover { color:#fff; }
+header.nav a.active { color:#fff; border-bottom:2px solid #60a5fa; }
+.wrap { max-width:1180px; margin:24px auto; padding:0 20px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:20px 22px; margin-bottom:20px; box-shadow:0 1px 3px rgba(0,0,0,.04); }
+h1 { font-size:24px; margin:6px 0 12px; } h2 { font-size:18px; margin:0 0 14px; }
+h3 { font-size:15px; margin:14px 0 8px; }
+.muted { color:var(--muted); font-size:13px; }
+.notice { background:#fff7ed; border:1px solid #fed7aa; color:#9a3412; padding:10px 14px;
+  border-radius:10px; font-size:13.5px; margin-bottom:16px; }
+textarea { width:100%; min-height:200px; border:1px solid var(--line); border-radius:10px;
+  padding:14px; font-size:15px; font-family:inherit; resize:vertical; }
+textarea:focus { outline:2px solid #bfdbfe; border-color:var(--blue); }
+button.btn { background:var(--blue); color:#fff; border:0; border-radius:9px; padding:10px 22px;
+  font-size:15px; cursor:pointer; margin-top:12px; }
+button.btn.secondary { background:#e5e7eb; color:#111827; margin-left:10px; }
+button.btn:disabled { opacity:.55; cursor:wait; }
+.pill { display:inline-block; padding:2px 10px; border-radius:999px; font-size:12px; font-weight:600; }
+.pill.human { background:#d1fae5; color:#065f46; }
+.pill.ai { background:#ffedd5; color:#9a3412; }
+.pill.green { background:#dcfce7; color:#166534; }
+.pill.yellow { background:#fef3c7; color:#92400e; }
+.pill.orange { background:#ffedd5; color:#9a3412; }
+.pill.red { background:#fee2e2; color:#991b1b; }
+.scorebar { margin:10px 0; }
+.scorebar .lab { display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:4px; }
+.track { height:10px; background:#eef2f7; border-radius:6px; overflow:hidden; position:relative; }
+.fill { height:100%; background:linear-gradient(90deg,#60a5fa,#f97316); border-radius:6px; }
+.thr-mark { position:absolute; top:-2px; bottom:-2px; width:2px; background:#dc2626; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+th,td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+th { background:#f9fafb; font-weight:600; white-space:nowrap; }
+tr:hover td { background:#f8fafc; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.kpi { background:#f8fafc; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+.kpi .num { font-size:26px; font-weight:700; }
+.kpi .cap { font-size:12.5px; color:var(--muted); }
+.suggestion { border-left:4px solid var(--blue); background:#f8fafc; padding:10px 14px;
+  border-radius:0 8px 8px 0; margin:10px 0; }
+.suggestion .lvl { font-size:12px; font-weight:700; color:var(--blue); }
+.suggestion.high { border-left-color:var(--red); } .suggestion.high .lvl { color:var(--red); }
+.suggestion.mid { border-left-color:var(--orange); } .suggestion.mid .lvl { color:var(--orange); }
+.phrase { display:inline-block; background:#fee2e2; color:#991b1b; border-radius:6px;
+  padding:1px 8px; margin:2px 4px 2px 0; font-size:13px; }
+figure { margin:0 0 18px; } figure img { width:100%; border:1px solid var(--line); border-radius:10px; }
+figcaption { font-size:12.5px; color:var(--muted); margin-top:6px; }
+.modal-bg { display:none; position:fixed; inset:0; background:rgba(15,23,42,.5); z-index:50;
+  padding:40px 16px; overflow:auto; }
+.modal { background:#fff; max-width:860px; margin:0 auto; border-radius:14px; padding:24px; }
+.close { float:right; border:0; background:#e5e7eb; border-radius:8px; padding:4px 12px; cursor:pointer; }
+.checklist li { margin:6px 0; list-style:none; } .checklist input { margin-right:8px; }
+code { background:#f1f5f9; padding:1px 6px; border-radius:5px; font-size:12.5px; }
+@media (max-width:860px){ .grid2,.grid3{grid-template-columns:1fr;} }
